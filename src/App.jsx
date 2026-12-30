@@ -8,6 +8,7 @@ import Services from './pages/Services'
 import Work from './pages/Work'
 import ProjectDetails from './pages/ProjectDetails'
 import Contact from './pages/Contact'
+import BackToTop from './components/BackToTop'
 
 function ScrollManager() {
   const { pathname } = useLocation()
@@ -25,5 +26,5 @@ export default function App() {
     <Route path="/work" element={<Work />} />
     <Route path="/work/:slug" element={<ProjectDetails />} />
     <Route path="/contact" element={<Contact />} />
-  </Routes></main><Footer /></>
+  </Routes></main><Footer /><BackToTop /></>
 }

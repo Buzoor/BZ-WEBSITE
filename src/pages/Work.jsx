@@ -1,5 +1,3 @@
-import { projects } from '../content/projects'
-import ProjectCard from '../components/ProjectCard'
-import SectionHeading from '../components/SectionHeading'
-import Reveal from '../components/Reveal'
-export default function Work() { return <><section className="page-hero work-hero"><div><span className="eyebrow">Selected work / Case studies</span><h1>Ideas, in<br /><em>the wild.</em></h1></div><p>A growing archive of questions, choices and creative outcomes.</p></section><section className="work-index section-pad"><Reveal><SectionHeading eyebrow="The archive" title="Every project starts somewhere." intro="The portfolio is ready for the stories that deserve to be documented. Add a project entry and its assets to keep this page growing." /></Reveal><div className="projects-grid projects-grid-large">{projects.map((project, index) => <Reveal key={project.slug}><ProjectCard project={project} index={index} /></Reveal>)}</div></section></> }
+import PageHero from '../components/PageHero'
+import OurWorks from '../components/OurWorks'
+export default function Work() { return <><PageHero className="work-hero" eyebrow="Selected work / Case studies" title={<>Ideas, made<br/><em>visible.</em></>} description="A selection of creative work, stories and experiences developed through strategy and imagination." image="/assets/images/hero/work-hero-design-gallery.png" imagePosition="65% center"/><section className="work-index section-pad"><OurWorks/><div className="explore-work"><h3>SEE THE FULL BODY OF WORK.</h3><a className="button button-outline" href="https://drive.google.com/drive/folders/1_o_APoFybF8KSDdxT11nz7dCKpqcYGvK?usp=drive_link" target="_blank" rel="noopener noreferrer">View full portfolio</a></div></section></> }

@@ -1,6 +1,6 @@
 export const siteConfig = {
   businessName: 'BZ Concept',
-  whatsappNumber: 'WHATSAPPNUMBER',
+  whatsappNumber: '2347068170263',
   email: 'EMAIL_PLACEHOLDER',
   instagram: 'https://instagram.com/PLACEHOLDER',
   linkedin: 'https://linkedin.com/company/PLACEHOLDER',
@@ -10,5 +10,6 @@ export const siteConfig = {
 }
 
 export function getWhatsAppUrl(message = siteConfig.whatsappMessage) {
-  return `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`
+  const number = siteConfig.whatsappNumber.replace(/\D/g, '')
+  return `https://wa.me/${number}?text=${encodeURIComponent(message)}`
 }
