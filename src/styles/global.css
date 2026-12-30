@@ -67,3 +67,5 @@ button,.button,input,textarea,select{border-radius:4px}.our-works-tile{border-ra
 @media(prefers-reduced-motion:reduce){.service-card__image{transition:none}}
 
 .design-preview-modal{padding-bottom:5rem}.design-preview-modal img{max-height:calc(92vh - 3rem)}.design-preview-close{top:auto;right:50%;bottom:clamp(1rem,3vh,2rem);transform:translateX(50%)}
+
+.difference.why-bz .difference-list{grid-column:1/-1;margin-top:0}
