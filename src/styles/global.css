@@ -69,3 +69,6 @@ button,.button,input,textarea,select{border-radius:4px}.our-works-tile{border-ra
 .design-preview-modal{padding-bottom:5rem}.design-preview-modal img{max-height:calc(92vh - 3rem)}.design-preview-close{top:auto;right:50%;bottom:clamp(1rem,3vh,2rem);transform:translateX(50%)}
 
 .difference.why-bz .difference-list{grid-column:1/-1;margin-top:0}
+
+.service-detail__image-wrapper{position:relative;width:100%;max-width:100%;aspect-ratio:4/3;overflow:hidden;margin-bottom:1.5rem;border-radius:3px;background:#181818}.service-detail__image{display:block;width:100%;max-width:100%;height:100%;object-fit:cover;object-position:center;filter:grayscale(1);transform:scale(1);transition:transform 650ms cubic-bezier(.22,1,.36,1),filter 650ms ease}.service-detail__image-wrapper:hover .service-detail__image,.service-detail:focus-within .service-detail__image{transform:scale(1.045);filter:grayscale(1) brightness(1.08)}.service-detail__image-wrapper~.eyebrow{display:block}
+@media(prefers-reduced-motion:reduce){.service-detail__image{transition:none}}
