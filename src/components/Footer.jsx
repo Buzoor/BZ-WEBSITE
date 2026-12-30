@@ -1,0 +1,3 @@
+import { Link } from 'react-router-dom'
+import { siteConfig } from '../config/siteConfig'
+export default function Footer() { return <footer className="footer"><div className="footer-top"><div><span className="eyebrow">BZ CONCEPT</span><p className="footer-tagline">IDEAS IN MOTION.<br />POSSIBILITIES ALIVE.</p></div><div className="footer-cta"><p>Have an idea in motion?</p><Link className="text-link" to="/contact">Let’s talk <span>↗</span></Link></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BZ Concept</span><div><a href={siteConfig.instagram}>Instagram</a><a href={siteConfig.linkedin}>LinkedIn</a><a href={siteConfig.youtube}>YouTube</a></div></div></footer> }

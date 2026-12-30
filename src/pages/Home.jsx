@@ -1,0 +1,16 @@
+import { Link } from 'react-router-dom'
+import WhatsAppButton from '../components/WhatsAppButton'
+import SectionHeading from '../components/SectionHeading'
+import ServiceCard from '../components/ServiceCard'
+import ProjectCard from '../components/ProjectCard'
+import Reveal from '../components/Reveal'
+import { services } from '../content/services'
+import { projects } from '../content/projects'
+export default function Home() { return <>
+  <section className="hero"><div className="hero-orbit"></div><div className="hero-content"><span className="eyebrow hero-eyebrow">Strategic creative & innovation studio</span><h1><span>Think<span className="punctuation">.</span></span><span>Create<span className="punctuation">.</span></span><span>Evolve<span className="punctuation">.</span></span></h1><div className="hero-footer"><p>We connect strategy, creativity and technology to move meaningful ideas forward.</p><WhatsAppButton /></div></div><span className="hero-scroll mono">Scroll to explore ↓</span></section>
+  <section className="intro section-pad"><Reveal><SectionHeading eyebrow="01 / The studio" title="Ideas need more than a good first thought." intro="They need direction. A point of view. A way to become real." /></Reveal><Reveal className="intro-copy"><p>BZ Concept is a multidisciplinary studio for businesses and organisations ready to understand what they are, express what they believe and create what comes next.</p><Link className="text-link" to="/about">Get to know BZ Concept <span>↗</span></Link></Reveal></section>
+  <section className="challenges section-pad"><div className="challenge-statement">Your next chapter<br /><em>starts with a question.</em></div><div className="challenge-list"><span className="eyebrow">Questions worth answering</span>{['Is your brand saying what you mean?', 'How do you turn an idea into momentum?', 'What could your story make possible?'].map((item, i) => <Reveal key={item}><div className="challenge-item"><span className="mono">0{i + 1}</span><p>{item}</p><span>↗</span></div></Reveal>)}</div></section>
+  <section className="services-preview section-pad"><Reveal><SectionHeading eyebrow="02 / What we do" title="Five ways to move an idea forward." intro="From the first strategic question to the final frame, we build the conditions for ideas to live." /></Reveal><div className="services-grid">{services.map((service, index) => <Reveal key={service.slug}><ServiceCard service={service} featured={index === 0} /></Reveal>)}</div><Link className="button button-outline" to="/services">See all capabilities <span className="button-arrow">↗</span></Link></section>
+  <section className="work-preview section-pad"><Reveal><SectionHeading eyebrow="03 / Selected work" title="Work in progress. Always." intro="Selected projects, coming soon. We believe the thinking behind the work matters as much as the work itself." /></Reveal><div className="projects-grid">{projects.map((project, index) => <Reveal key={project.slug}><ProjectCard project={project} index={index} /></Reveal>)}</div><Link className="text-link" to="/work">Explore our work <span>↗</span></Link></section>
+  <section className="home-cta"><div className="loop-mark">∞</div><span className="eyebrow">Start a conversation</span><h2>Let’s make the next<br /><em>move meaningful.</em></h2><WhatsAppButton /></section>
+</> }
