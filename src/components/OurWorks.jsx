@@ -62,7 +62,7 @@ function WorkCarousel({ title, items, videos = false }) {
         })}
       </div>)}
     </div>
-    {video && <div className="video-modal" role="dialog" aria-modal="true" aria-label="Video preview" onClick={() => setVideo(null)}><button className="video-preview-close" onClick={() => setVideo(null)} aria-label="Close video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button><iframe src={video.videoUrl} title="Video preview" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/></div>}
+    {video && <div className="video-modal" role="dialog" aria-modal="true" aria-label="Video preview" onClick={() => setVideo(null)}><button className="video-preview-close" onClick={() => setVideo(null)} aria-label="Close video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button><iframe src={`${video.videoUrl}?autoplay=1`} title="Video preview" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/></div>}
     {designPreview && <div className="design-preview-modal" role="dialog" aria-modal="true" aria-label={`${designPreview.title} full design preview`} onClick={() => setDesignPreview(null)}><button type="button" className="design-preview-close" onClick={() => setDesignPreview(null)} aria-label="Close design preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button><img src={designPreview.cover} alt={designPreview.title} onClick={event => event.stopPropagation()}/></div>}
   </section>
 }
